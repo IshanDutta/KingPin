@@ -7,11 +7,12 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: MI_ArtTest_Scene
+  m_Name: MI_ArtTest_HandPaintedPBR
   m_Shader: {fileID: -6465566751694194690, guid: f5468fa5b29815746bc96414ee61e189, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
+  - _USE_AO_TEXTURE
   - _USE_BC_TEXTURE
   - _USE_METALLIC_TEXTURE
   - _USE_NORMAL_TEXTURE
@@ -62,7 +63,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Roughness: 0
-    - _USE_AO_TEXTURE: 0
+    - _USE_AO_TEXTURE: 1
     - _USE_BC_TEXTURE: 1
     - _USE_METALLIC_TEXTURE: 1
     - _USE_NORMAL_TEXTURE: 1
