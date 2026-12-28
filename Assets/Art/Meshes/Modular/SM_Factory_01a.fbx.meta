@@ -7,7 +7,12 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Base_Texture
+      name: Tileable_Brick_Blockout
+    second: {fileID: 2100000, guid: 139a620664cdcc249bb94c53682d6098, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TrimSheet_Stone
     second: {fileID: 2100000, guid: fac134a967dbc1e4890df085de1a15ce, type: 2}
   materials:
     materialImportMode: 2
