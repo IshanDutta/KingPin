@@ -29,11 +29,27 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Base_Color_Map:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 0a0d4645779595e4db1d281cc1c9dd0d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Base_Normal_Map:
+        m_Texture: {fileID: 2800000, guid: 002e91be6916d3b49b8c9651be0468b1, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _G_Base_Color_Map:
         m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Height_Map:
+        m_Texture: {fileID: 2800000, guid: cd56e7c0628582e49a25bbf01e1341c1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Layer_1_Normal_Map:
+        m_Texture: {fileID: 2800000, guid: 4c6406c2259e2c5499fd1bec7da8da00, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ORMH_Map:
+        m_Texture: {fileID: 2800000, guid: 94e4878317893584e9dccb0aa1c00b91, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _R_Base_Color_Map:
@@ -55,12 +71,21 @@ Material:
     m_Ints: []
     m_Floats:
     - _B_Tiling: 1
+    - _Base_Color_Blend_Value: 0
+    - _Base_Normal_Map_Strenght: 1
     - _Base_Tiling: 1
     - _G_Tiling: 1
+    - _Height_Blend_Strenght: 0
+    - _Layer_1_Normal_Map_Strenght: 0
+    - _Plaster_Edge: -2.06
+    - _Plaster_Regular: -0.34
     - _QueueControl: 0
     - _QueueOffset: 0
     - _R_Tiling: 1
-    m_Colors: []
+    m_Colors:
+    - _Base_Color_Value_Adjust: {r: 0.8679245, g: 0.8679245, b: 0.8679245, a: 1}
+    - _Edge_Color_Tint: {r: 0.3301887, g: 0.14824797, b: 0, a: 1}
+    - _Plaster_Color_Tint: {r: 0.735849, g: 0.4190563, b: 0.30891773, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &6398885580168651118
