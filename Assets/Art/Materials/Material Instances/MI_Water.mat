@@ -37,6 +37,10 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _Foam_Mask_Map:
+        m_Texture: {fileID: 2800000, guid: dadd57ef2ede83c4f91d0a43d571052c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _Main_Normal_Map:
         m_Texture: {fileID: 2800000, guid: 515063d5fe59d2449bfcea4724f04b4c, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -59,13 +63,15 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Depth: 2
+    - _Depth: 1.5
     - _Depth_Sample_Offset: 0.002
     - _Displacement: 0.8
     - _Foam_Distance: 2.5
-    - _Foam_Scale: 5.85
+    - _Foam_Mask_Intensity: 1.31
+    - _Foam_Mask_Tiling: 1
+    - _Foam_Scale: 93.7
     - _Main_Normal_Tiling: 50
-    - _Main_Offset_Speed: 100
+    - _Main_Offset_Speed: 70
     - _Noise_Tiling: 90
     - _Normal_Strenght: 1
     - _QueueControl: 0
@@ -73,11 +79,11 @@ Material:
     - _Roughness: 1
     - _Secondary_Normal_Tiling: 3
     - _Secondary_Offset_Speed: -90
-    - _Strenght: 1
+    - _Strenght: 0.47
     m_Colors:
-    - _Deep_Water_Color: {r: 0, g: 0.4038721, b: 0.617, a: 1}
+    - _Deep_Water_Color: {r: 0, g: 0.4316003, b: 0.6886792, a: 1}
     - _Foam_Color: {r: 1, g: 1, b: 1, a: 1}
     - _Foam_Velocity: {r: 0.01, g: 0.01, b: 0, a: 0}
-    - _Shallow_Water_Color: {r: 0.15284523, g: 0.6526905, b: 0.694, a: 1}
+    - _Shallow_Water_Color: {r: 0, g: 0.70944965, b: 0.754717, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
