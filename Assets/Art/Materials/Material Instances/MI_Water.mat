@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-7489383254798950394
+--- !u!114 &-5481466210030915482
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: MI_Water
-  m_Shader: {fileID: -6465566751694194690, guid: f5468fa5b29815746bc96414ee61e189, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: d085d400e86e5a84cacd52944f51d9f2, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -33,20 +33,16 @@ Material:
   stringTagMap: {}
   disabledShaderPasses:
   - MOTIONVECTORS
-  m_LockedProperties: 
+  m_LockedProperties: _Shallow_Water_Color
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-    - _Base_Color_Texture:
-        m_Texture: {fileID: 0}
+    - _Main_Normal_Map:
+        m_Texture: {fileID: 2800000, guid: 515063d5fe59d2449bfcea4724f04b4c, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Normal_Texture:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _ORMH:
-        m_Texture: {fileID: 0}
+    - _Secondary_Normal_Map:
+        m_Texture: {fileID: 2800000, guid: 515063d5fe59d2449bfcea4724f04b4c, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -63,12 +59,25 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _Depth: 2
+    - _Depth_Sample_Offset: 0.002
+    - _Displacement: 0.8
+    - _Foam_Distance: 2.5
+    - _Foam_Scale: 5.85
+    - _Main_Normal_Tiling: 50
+    - _Main_Offset_Speed: 100
+    - _Noise_Tiling: 90
+    - _Normal_Strenght: 1
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _USE_BC_TEXTURE: 0
-    - _USE_NORMAL_TEXTURE: 0
+    - _Roughness: 1
+    - _Secondary_Normal_Tiling: 3
+    - _Secondary_Offset_Speed: -90
+    - _Strenght: 1
     m_Colors:
-    - _Base_Color: {r: 0.24830188, g: 0.4433962, b: 0.26992807, a: 1}
-    - _Normal: {r: 0, g: 0, b: 1, a: 1}
+    - _Deep_Water_Color: {r: 0, g: 0.4038721, b: 0.617, a: 1}
+    - _Foam_Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Foam_Velocity: {r: 0.01, g: 0.01, b: 0, a: 0}
+    - _Shallow_Water_Color: {r: 0.15284523, g: 0.6526905, b: 0.694, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
